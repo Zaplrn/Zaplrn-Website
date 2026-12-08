@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Sitemap for https://zaplrn.com
+  Sitemap for https://www.zaplrn.com
 
   Only canonical, indexable URLs are listed. The legacy aliases /home, /terms
   and /cookies are deliberately excluded: they redirect in the SPA router and
@@ -12,50 +12,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
-    <loc>https://zaplrn.com/</loc>
-    <lastmod>2026-08-06</lastmod>
+    <loc>https://www.zaplrn.com/</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
-    <loc>https://zaplrn.com/contact</loc>
-    <lastmod>2026-08-06</lastmod>
+    <loc>https://www.zaplrn.com/contact</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://zaplrn.com/community-guidelines</loc>
-    <lastmod>2026-08-06</lastmod>
+    <loc>https://www.zaplrn.com/community-guidelines</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
 
   <url>
-    <loc>https://zaplrn.com/privacy-policy</loc>
-    <lastmod>2026-08-06</lastmod>
+    <loc>https://www.zaplrn.com/privacy-policy</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
 
   <url>
-    <loc>https://zaplrn.com/terms-and-conditions</loc>
-    <lastmod>2026-08-06</lastmod>
+    <loc>https://www.zaplrn.com/terms-and-conditions</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
 
   <url>
-    <loc>https://zaplrn.com/cookie-policy</loc>
-    <lastmod>2026-08-06</lastmod>
+    <loc>https://www.zaplrn.com/cookie-policy</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
 
   <url>
-    <loc>https://zaplrn.com/account-deletion</loc>
-    <lastmod>2026-08-06</lastmod>
+    <loc>https://www.zaplrn.com/account-deletion</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

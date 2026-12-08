@@ -3,6 +3,7 @@ import {
   BRAND,
   SAME_AS,
   CONTACT,
+  STORE,
   absoluteUrl,
 } from "./siteConfig";
 
@@ -23,7 +24,8 @@ import {
  *   - AggregateRating / Review — must never be fabricated.
  *   - BlogPosting / Article — no blog or article content exists yet.
  *   - Person — no named individuals are published on the site.
- *   - Offers on SoftwareApplication — app pricing is not yet public.
+ *   - aggregateRating / review on SoftwareApplication — add only once real
+ *     store ratings exist (Google penalises invented ratings).
  */
 
 export const ORG_ID = `${SITE_URL}/#organization`;
@@ -91,6 +93,13 @@ export function softwareApplicationSchema() {
     applicationSubCategory: "Microlearning",
     operatingSystem: "Android, iOS",
     url: SITE_URL,
+    installUrl: [STORE.playStore, STORE.appStore],
+    offers: {
+      "@type": "Offer",
+      price: "0",
+      priceCurrency: "INR",
+      availability: "https://schema.org/InStock",
+    },
     description: BRAND.summary,
     publisher: { "@id": ORG_ID },
     inLanguage: "en",
@@ -162,7 +171,7 @@ export const FAQS = [
   },
   {
     q: "Is Zaplrn available on Android and iOS?",
-    a: "Zaplrn is being released for both Android and iOS. The Play Store and App Store listings are marked coming soon on the website.",
+    a: "Zaplrn is available on both Android (Google Play Store) and iOS (Apple App Store).",
   },
   {
     q: "How do I delete my Zaplrn account?",
