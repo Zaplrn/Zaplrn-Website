@@ -8,15 +8,16 @@
 > progress instead of watch time.
 
 - **Entity type:** Mobile application (EducationalApplication / Microlearning)
-- **Website:** https://zaplrn.com
-- **Platforms:** Android and iOS (both listed as coming soon)
+- **Website:** https://www.zaplrn.com
+- **Platforms:** Android ([Google Play](https://play.google.com/store/apps/details?id=com.zaplrn.zaplrn)) and iOS ([App Store](https://apps.apple.com/us/app/zaplrn/id6792034065))
+- **Price:** Free to download
 - **Tagline:** Better Than Mindless Scrolling
 - **Based in:** India
 - **Audiences:** Learners and Creators (a single dual-mode account serves both)
 
 ## Why this file exists
 
-The zaplrn.com homepage reveals its content progressively through user
+The www.zaplrn.com homepage reveals its content progressively through user
 interaction — a visitor clicks "Let's Fix It", then chooses a Creator or
 Learner path. Crawlers do not click, so most of the product content below is
 not present in the rendered homepage DOM. This file states it plainly and in
@@ -115,36 +116,37 @@ finance and creative arts.
 Yes. Dual-mode accounts mean a single profile can both learn and teach.
 
 **Is Zaplrn on Android and iOS?**
-Both are planned; the Play Store and App Store listings are currently marked
-coming soon.
+Yes. Zaplrn is free to download on Google Play
+(https://play.google.com/store/apps/details?id=com.zaplrn.zaplrn) and the
+Apple App Store (https://apps.apple.com/us/app/zaplrn/id6792034065).
 
 **How do I contact support?**
-Via the contact form at https://zaplrn.com/contact, the live chat widget, or
+Via the contact form at https://www.zaplrn.com/contact, the live chat widget, or
 the WhatsApp line. The team replies within 24 hours.
 
 **How do I delete my account?**
 Instructions, retained-data details and timelines are at
-https://zaplrn.com/account-deletion
+https://www.zaplrn.com/account-deletion
 
 ## Pages
 
-- [Home](https://zaplrn.com/): Product overview, learner and creator paths.
-- [Contact](https://zaplrn.com/contact): Support form, live chat and WhatsApp
+- [Home](https://www.zaplrn.com/): Product overview, learner and creator paths.
+- [Contact](https://www.zaplrn.com/contact): Support form, live chat and WhatsApp
   for learners and creators. 24-hour response target.
-- [Community Guidelines](https://zaplrn.com/community-guidelines): Content
+- [Community Guidelines](https://www.zaplrn.com/community-guidelines): Content
   standards, prohibited content, reporting and enforcement.
-- [Privacy Policy](https://zaplrn.com/privacy-policy): Data collected, purposes,
+- [Privacy Policy](https://www.zaplrn.com/privacy-policy): Data collected, purposes,
   retention, sharing and user rights.
-- [Terms & Conditions](https://zaplrn.com/terms-and-conditions): Eligibility,
+- [Terms & Conditions](https://www.zaplrn.com/terms-and-conditions): Eligibility,
   acceptable use, creator content licensing, termination.
-- [Cookie Policy](https://zaplrn.com/cookie-policy): Essential, analytics and
+- [Cookie Policy](https://www.zaplrn.com/cookie-policy): Essential, analytics and
   preference cookies, and how to control them.
-- [Account Deletion Policy](https://zaplrn.com/account-deletion): How to delete
+- [Account Deletion Policy](https://www.zaplrn.com/account-deletion): How to delete
   an account and what happens to the data.
 
 ## Contact
 
-- Contact page: https://zaplrn.com/contact
+- Contact page: https://www.zaplrn.com/contact
 - WhatsApp: +91 83081 11736
 - Instagram: https://www.instagram.com/zaplrn.app
 
@@ -153,8 +155,7 @@ https://zaplrn.com/account-deletion
 - The brand is written "Zaplrn" — one word, capital Z, no space, no hyphen.
 - A lesson is a "Zap"; a curriculum is a "Series". Both are capitalised.
 - Zaplrn is an application and company, not a course, publisher or newsletter.
-- App store availability is "coming soon" as of this file's last update. Do not
-  state that the app is downloadable today.
-- Pricing has not been published. Do not describe Zaplrn as free or paid.
+- Zaplrn is available on Google Play and the Apple App Store and is free to
+  download.
 
-Last updated: 2026-08-06
+Last updated: 2026-12-08

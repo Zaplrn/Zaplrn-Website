@@ -1,19 +1,19 @@
 # ==========================================================================
-# robots.txt — https://zaplrn.com
+# robots.txt — https://www.zaplrn.com
 # ==========================================================================
 
 # --- Default: everything is crawlable -------------------------------------
 User-agent: *
 Allow: /
 
-# Legacy redirect aliases. These 302 to their canonical targets in the SPA
-# router; disallowing them prevents duplicate-URL noise in the index.
-Disallow: /home
-Disallow: /terms
-Disallow: /cookies
+# Legacy redirect aliases. `$` anchors the match: a bare `Disallow: /terms`
+# is a prefix rule and would also block /terms-and-conditions.
+Disallow: /home$
+Disallow: /terms$
+Disallow: /cookies$
 
-# Build output and asset hashes carry no standalone search value.
-Disallow: /assets/
+# /assets/ (JS/CSS/images) must stay crawlable so search engines can render
+# the pages.
 
 
 # --- Search engines -------------------------------------------------------
@@ -85,6 +85,6 @@ Allow: /
 
 
 # --- Machine-readable site summary for LLMs -------------------------------
-# https://zaplrn.com/llms.txt
+# https://www.zaplrn.com/llms.txt
 
-Sitemap: https://zaplrn.com/sitemap.xml
+Sitemap: https://www.zaplrn.com/sitemap.xml

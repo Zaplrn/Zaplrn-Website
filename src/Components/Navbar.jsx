@@ -3,12 +3,11 @@ import { Link } from "react-router-dom";
 import ZaplrnLogo from "../assets/Zaplrn_logo.svg";
 import PlayStoreImg from "../assets/playstore-icon.png";
 import AppStoreImg from "../assets/appstore-icon.png";
-import ComingSoonModal from "./modelComponent/CommingSoonModel";
 
 // ─── Sub-components ──────────────────────────────────────────────────────────
-function StoreButton({ icon, label, iconSize = 22, onClick }) {
+function StoreButton({ icon, label, iconSize = 22, href, onClick }) {
   return (
-    <button className="store-btn" type="button" aria-label={`${label} — coming soon`} onClick={onClick}>
+    <a className="store-btn" href={href} target="_blank" rel="noopener noreferrer" onClick={onClick}>
       {/* Decorative: the visible {label} text already names the button, so a
           non-empty alt would make screen readers announce it twice. */}
       <img
@@ -20,7 +19,7 @@ function StoreButton({ icon, label, iconSize = 22, onClick }) {
         decoding="async"
       />
       {label}
-    </button>
+    </a>
   );
 }
 
@@ -56,7 +55,6 @@ function HamburgerIcon({ open }) {
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-  const [showComingSoon, setShowComingSoon] = useState(false);
 
   // Track scroll position for the sticky blur effect
   useEffect(() => {
@@ -223,13 +221,13 @@ export default function Navbar() {
             <StoreButton
               icon={PlayStoreImg}
               label="Play Store"
-              onClick={() => setShowComingSoon(true)}
+              href="https://play.google.com/store/apps/details?id=com.zaplrn.zaplrn&pcampaignid=web_share"
             />
 
             <StoreButton
               icon={AppStoreImg}
               label="App Store"
-              onClick={() => setShowComingSoon(true)}
+              href="https://apps.apple.com/us/app/zaplrn/id6792034065"
             />
           </div>
 
@@ -249,28 +247,20 @@ export default function Navbar() {
               <StoreButton
                 icon={PlayStoreImg}
                 label="Play Store"
-                onClick={() => {
-                  setShowComingSoon(true);
-                  setMenuOpen(false);
-                }}
+                href="https://play.google.com/store/apps/details?id=com.zaplrn.zaplrn&pcampaignid=web_share"
+                onClick={() => setMenuOpen(false)}
               />
 
               <StoreButton
                 icon={AppStoreImg}
                 label="App Store"
-                onClick={() => {
-                  setShowComingSoon(true);
-                  setMenuOpen(false);
-                }}
+                href="https://apps.apple.com/us/app/zaplrn/id6792034065"
+                onClick={() => setMenuOpen(false)}
               />
             </div>
           )}
         </div>
       </nav>
-      <ComingSoonModal
-        isOpen={showComingSoon}
-        onClose={() => setShowComingSoon(false)}
-      />
     </>
   );
 }

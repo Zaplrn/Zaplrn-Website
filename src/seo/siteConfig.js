@@ -11,7 +11,12 @@
  * SITE_URL. If SITE_URL changes, update those four files too.
  */
 
-export const SITE_URL = "https://zaplrn.com";
+export const SITE_URL = "https://www.zaplrn.com";
+
+export const STORE = {
+  playStore: "https://play.google.com/store/apps/details?id=com.zaplrn.zaplrn",
+  appStore: "https://apps.apple.com/us/app/zaplrn/id6792034065",
+};
 
 export const BRAND = {
   name: "Zaplrn",
@@ -76,7 +81,7 @@ export const CONTACT = {
 
 /** Absolute-URL helper. Guarantees no double slash and no trailing slash. */
 export function absoluteUrl(path = "/") {
-  if (path === "/") return SITE_URL;
+  if (path === "/") return `${SITE_URL}/`;
   return `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`.replace(
     /\/+$/,
     "",

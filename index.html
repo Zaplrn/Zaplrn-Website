@@ -49,12 +49,10 @@
     <meta name="apple-mobile-web-app-title" content="Zaplrn" />
     <meta name="theme-color" content="#010101" />
     <meta name="color-scheme" content="dark" />
-    <link rel="canonical" href="https://zaplrn.com" />
+    <link rel="canonical" href="https://www.zaplrn.com/" />
 
     <!-- Language / locale -->
     <meta http-equiv="content-language" content="en" />
-    <link rel="alternate" hreflang="en" href="https://zaplrn.com" />
-    <link rel="alternate" hreflang="x-default" href="https://zaplrn.com" />
 
     <!-- Favicons. NOTE: previously declared type="image/svg+xml" while
          pointing at a .png, which is a MIME mismatch some browsers reject. -->
@@ -73,8 +71,8 @@
       property="og:description"
       content="Zaplrn turns screen time into skill time. Learn from industry practitioners in 60-second video lessons called Zaps, organised into structured Series."
     />
-    <meta property="og:url" content="https://zaplrn.com" />
-    <meta property="og:image" content="https://zaplrn.com/favicon.png" />
+    <meta property="og:url" content="https://www.zaplrn.com" />
+    <meta property="og:image" content="https://www.zaplrn.com/favicon.png" />
     <meta
       property="og:image:alt"
       content="Zaplrn — Better Than Mindless Scrolling"
@@ -92,7 +90,7 @@
       name="twitter:description"
       content="Zaplrn turns screen time into skill time. Learn from industry practitioners in 60-second video lessons called Zaps, organised into structured Series."
     />
-    <meta name="twitter:image" content="https://zaplrn.com/favicon.png" />
+    <meta name="twitter:image" content="https://www.zaplrn.com/favicon.png" />
     <meta
       name="twitter:image:alt"
       content="Zaplrn — Better Than Mindless Scrolling"
@@ -116,21 +114,21 @@
         "@graph": [
           {
             "@type": "Organization",
-            "@id": "https://zaplrn.com/#organization",
+            "@id": "https://www.zaplrn.com/#organization",
             "name": "Zaplrn",
             "legalName": "Zaplrn",
-            "url": "https://zaplrn.com",
+            "url": "https://www.zaplrn.com",
             "description": "Zaplrn is a microlearning app where every lesson is a 60-second Zap — a short, structured video that teaches one concept, organised into curated Series by industry practitioners.",
             "slogan": "Better Than Mindless Scrolling",
             "foundingLocation": { "@type": "Place", "name": "India" },
             "logo": {
               "@type": "ImageObject",
-              "@id": "https://zaplrn.com/#logo",
-              "url": "https://zaplrn.com/favicon.png",
-              "contentUrl": "https://zaplrn.com/favicon.png",
+              "@id": "https://www.zaplrn.com/#logo",
+              "url": "https://www.zaplrn.com/favicon.png",
+              "contentUrl": "https://www.zaplrn.com/favicon.png",
               "caption": "Zaplrn logo"
             },
-            "image": { "@id": "https://zaplrn.com/#logo" },
+            "image": { "@id": "https://www.zaplrn.com/#logo" },
             "sameAs": [
               "https://www.instagram.com/zaplrn.app",
               "https://www.linkedin.com/company/zaplrn",
@@ -141,7 +139,7 @@
               {
                 "@type": "ContactPoint",
                 "contactType": "customer support",
-                "url": "https://zaplrn.com/contact",
+                "url": "https://www.zaplrn.com/contact",
                 "telephone": "+918308111736",
                 "areaServed": "Worldwide",
                 "availableLanguage": ["en"]
@@ -150,23 +148,33 @@
           },
           {
             "@type": "WebSite",
-            "@id": "https://zaplrn.com/#website",
-            "url": "https://zaplrn.com",
+            "@id": "https://www.zaplrn.com/#website",
+            "url": "https://www.zaplrn.com",
             "name": "Zaplrn",
             "description": "Zaplrn is a microlearning app where every lesson is a 60-second Zap — a short, structured video that teaches one concept, organised into curated Series by industry practitioners.",
-            "publisher": { "@id": "https://zaplrn.com/#organization" },
+            "publisher": { "@id": "https://www.zaplrn.com/#organization" },
             "inLanguage": "en"
           },
           {
             "@type": "SoftwareApplication",
-            "@id": "https://zaplrn.com/#app",
+            "@id": "https://www.zaplrn.com/#app",
             "name": "Zaplrn",
             "applicationCategory": "EducationalApplication",
             "applicationSubCategory": "Microlearning",
             "operatingSystem": "Android, iOS",
-            "url": "https://zaplrn.com",
+            "url": "https://www.zaplrn.com/",
+            "installUrl": [
+              "https://play.google.com/store/apps/details?id=com.zaplrn.zaplrn",
+              "https://apps.apple.com/us/app/zaplrn/id6792034065"
+            ],
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "INR",
+              "availability": "https://schema.org/InStock"
+            },
             "description": "Zaplrn is a microlearning app where every lesson is a 60-second Zap — a short, structured video that teaches one concept, organised into curated Series by industry practitioners.",
-            "publisher": { "@id": "https://zaplrn.com/#organization" },
+            "publisher": { "@id": "https://www.zaplrn.com/#organization" },
             "inLanguage": "en",
             "audience": [
               {
@@ -193,19 +201,19 @@
           },
           {
             "@type": "WebPage",
-            "@id": "https://zaplrn.com/#webpage",
-            "url": "https://zaplrn.com",
+            "@id": "https://www.zaplrn.com/#webpage",
+            "url": "https://www.zaplrn.com",
             "name": "Zaplrn — 60-Second Microlearning App",
             "description": "Zaplrn is a microlearning mobile app that replaces mindless scrolling with 60-second video lessons, called Zaps, taught by industry practitioners and organised into structured Series.",
-            "isPartOf": { "@id": "https://zaplrn.com/#website" },
-            "about": { "@id": "https://zaplrn.com/#organization" },
-            "mainEntity": { "@id": "https://zaplrn.com/#app" },
-            "publisher": { "@id": "https://zaplrn.com/#organization" },
+            "isPartOf": { "@id": "https://www.zaplrn.com/#website" },
+            "about": { "@id": "https://www.zaplrn.com/#organization" },
+            "mainEntity": { "@id": "https://www.zaplrn.com/#app" },
+            "publisher": { "@id": "https://www.zaplrn.com/#organization" },
             "inLanguage": "en"
           },
           {
             "@type": "FAQPage",
-            "@id": "https://zaplrn.com/#faq",
+            "@id": "https://www.zaplrn.com/#faq",
             "mainEntity": [
               {
                 "@type": "Question",
@@ -268,7 +276,7 @@
                 "name": "Is Zaplrn available on Android and iOS?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Zaplrn is being released for both Android and iOS. The Play Store and App Store listings are marked coming soon on the website."
+                  "text": "Zaplrn is available on both Android (Google Play Store) and iOS (Apple App Store)."
                 }
               },
               {
@@ -320,6 +328,30 @@
           <li><a href="/account-deletion">Account Deletion Policy</a></li>
         </ul>
       </nav>
+      <h2>What Zaplrn offers learners</h2>
+      <ul>
+        <li><strong>The 60-second knowledge bomb.</strong> Master one concept at a time. Every Zap is a distilled, high-impact lesson that fits into the gaps of your day — between meetings, on a commute, or over coffee.</li>
+        <li><strong>Structured learning Series.</strong> Instead of jumping between random videos, follow curated Series that form a complete curriculum, served one minute at a time, from Day 1 to Done.</li>
+        <li><strong>Goal-driven discovery.</strong> Browse by industry — finance, technology, business and creative arts — and get suggestions for the skills you need for your next milestone.</li>
+        <li><strong>Mentorship in your pocket.</strong> Integrated Mastery Chat connects you directly with the experts who created the Zaps.</li>
+        <li><strong>Skill-progress dashboard.</strong> A Skills Unlocked meter grows as you complete Series and Zaps, tracking transformation rather than watch time.</li>
+      </ul>
+      <h2>What Zaplrn offers creators</h2>
+      <ul>
+        <li><strong>The Series Architect.</strong> Chain individual Zaps into a structured Series instead of posting disconnected clips that disappear.</li>
+        <li><strong>Concentrated teaching.</strong> The 60-second cap forces every lesson down to its most valuable idea.</li>
+        <li><strong>Deep-dive analytics.</strong> See completion rates and exactly where learners drop off, so every Series keeps improving.</li>
+        <li><strong>One dual-mode account.</strong> Every Zaplrn user can both learn and teach without creating a second profile.</li>
+      </ul>
+      <h2>Download Zaplrn</h2>
+      <p>
+        Zaplrn is free to download on
+        <a href="https://play.google.com/store/apps/details?id=com.zaplrn.zaplrn">Google Play</a>
+        and the
+        <a href="https://apps.apple.com/us/app/zaplrn/id6792034065">Apple App Store</a>.
+        Turn your daily screen time into a structured professional asset — one
+        60-second Zap at a time.
+      </p>
       <p>This site requires JavaScript for the full experience.</p>
     </noscript>
 

@@ -1,7 +1,6 @@
-import { useState, useEffect, useRef } from "react";
+import { useEffect, useRef } from "react";
 import PlayStoreImg from "../assets/footer-PlayStore-Icon.png";
 import AppStoreImg from "../assets/footer-AppStore-Icon.png";
-import ComingSoonModal from "./modelComponent/CommingSoonModel";
 
 function StarField() {
   const canvasRef = useRef(null);
@@ -118,7 +117,6 @@ function StarField() {
 }
 
 export default function DownloadCTA() {
-  const [showComingSoon, setShowComingSoon] = useState(false);
 
   return (
     <section
@@ -148,8 +146,10 @@ export default function DownloadCTA() {
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12 sm:mb-16">
           {/* Play Store Button */}
-          <button
-            onClick={() => setShowComingSoon(true)}
+          <a
+            href="https://play.google.com/store/apps/details?id=com.zaplrn.zaplrn&pcampaignid=web_share"
+            target="_blank"
+            rel="noopener noreferrer"
             className="flex items-center justify-center cursor-pointer gap-3 bg-white text-black px-8 py-3 rounded-full hover:bg-gray-200 transition-colors w-full max-w-70 sm:w-auto sm:max-w-none"
           >
             <img
@@ -168,11 +168,13 @@ export default function DownloadCTA() {
             >
               Play Store
             </span>
-          </button>
+          </a>
 
           {/* App Store Button */}
-          <button
-            onClick={() => setShowComingSoon(true)}
+          <a
+            href="https://apps.apple.com/us/app/zaplrn/id6792034065"
+            target="_blank"
+            rel="noopener noreferrer"
             className="flex items-center justify-center cursor-pointer gap-3 bg-white text-black px-8 py-3 rounded-full hover:bg-gray-200 transition-colors w-full max-w-70 sm:w-auto sm:max-w-none"
           >
             <img
@@ -191,12 +193,8 @@ export default function DownloadCTA() {
             >
               App Store
             </span>
-          </button>
+          </a>
         </div>
-        <ComingSoonModal
-          isOpen={showComingSoon}
-          onClose={() => setShowComingSoon(false)}
-        />
       </div>
     </section>
   );
